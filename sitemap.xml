@@ -1,4 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://ileniapanteghini.it/</loc><lastmod>2026-12-04</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url>
+    <loc>https://ileniapanteghini.it/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <image:image><image:loc>https://ileniapanteghini.it/img/ilenia-panteghini.webp</image:loc></image:image>
+    <image:image><image:loc>https://ileniapanteghini.it/img/og-ilenia-panteghini.jpg</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://ileniapanteghini.it/img/storytime-poster.webp</video:thumbnail_loc>
+      <video:title>La mia storia, raccontata da me · Podcast Storytime di Ilenia Panteghini</video:title>
+      <video:description>Ilenia Panteghini racconta da dove è partita, cosa le ha fatto cambiare prospettiva e come è nato il suo percorso di crescita personale.</video:description>
+      <video:content_loc>https://ileniapanteghini.it/video/ilenia-storytime.mp4</video:content_loc>
+      <video:duration>499</video:duration>
+      <video:publication_date>2026-11-23T16:10:00+01:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
 </urlset>
