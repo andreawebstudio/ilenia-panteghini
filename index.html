@@ -37,11 +37,9 @@
 <meta name="twitter:description" content="Percorsi di autostima, gratitudine ed energia femminile, con una prima chiamata conoscitiva gratuita di 45 minuti.">
 <meta name="twitter:image" content="https://ileniapanteghini.it/img/og-ilenia-panteghini.jpg">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preconnect" href="https://images.unsplash.com" crossorigin>
-<link rel="preload" as="image" href="https://images.unsplash.com/photo-1602615644018-d071a559f79a?auto=format&fit=crop&w=1600&q=70" imagesrcset="https://images.unsplash.com/photo-1602615644018-d071a559f79a?auto=format&fit=crop&w=800&q=70 800w, https://images.unsplash.com/photo-1602615644018-d071a559f79a?auto=format&fit=crop&w=1600&q=70 1600w, https://images.unsplash.com/photo-1602615644018-d071a559f79a?auto=format&fit=crop&w=2400&q=70 2400w" imagesizes="100vw" fetchpriority="high">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero-radici-1600.webp" imagesrcset="img/hero-radici-800.webp 800w, img/hero-radici-1600.webp 1600w, img/hero-radici-2400.webp 2400w" imagesizes="100vw" fetchpriority="high">
+<link rel="preload" href="/fonts/cormorant-garamond.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin>
 
 <script type="application/ld+json">
 {
@@ -533,6 +531,9 @@
 </script>
 
 <style>
+@font-face{font-family:"Cormorant Garamond";font-style:normal;font-weight:500 700;font-display:swap;src:url(/fonts/cormorant-garamond.woff2) format("woff2")}
+@font-face{font-family:"Cormorant Garamond";font-style:italic;font-weight:500 600;font-display:swap;src:url(/fonts/cormorant-garamond-italic.woff2) format("woff2")}
+@font-face{font-family:"Montserrat";font-style:normal;font-weight:400 600;font-display:swap;src:url(/fonts/montserrat.woff2) format("woff2")}
 :root{
   --teal:#126A70;
   --rose:#D78F9F;
@@ -1078,10 +1079,10 @@ body.nav-open{overflow:hidden}
 <!-- 2. HERO -->
 <section class="hero" id="home" aria-labelledby="hero-title">
   <img class="hero-bg"
-       src="https://images.unsplash.com/photo-1602615644018-d071a559f79a?auto=format&fit=crop&w=1600&q=70"
-       srcset="https://images.unsplash.com/photo-1602615644018-d071a559f79a?auto=format&fit=crop&w=800&q=70 800w,
-               https://images.unsplash.com/photo-1602615644018-d071a559f79a?auto=format&fit=crop&w=1600&q=70 1600w,
-               https://images.unsplash.com/photo-1602615644018-d071a559f79a?auto=format&fit=crop&w=2400&q=70 2400w"
+       src="img/hero-radici-1600.webp"
+       srcset="img/hero-radici-800.webp 800w,
+               img/hero-radici-1600.webp 1600w,
+               img/hero-radici-2400.webp 2400w"
        sizes="100vw" width="1600" height="1067" alt="" fetchpriority="high">
   <svg class="hero-roots" viewBox="0 0 560 120" aria-hidden="true">
     <path d="M280 0v40M280 40c-10 18-40 30-80 38s-70 22-90 42M280 40c10 18 40 30 80 38s70 22 90 42M280 52c-4 22-22 40-48 52s-34 16-40 16M280 52c4 22 22 40 48 52s34 16 40 16M280 60v60M200 78c-16-2-34 4-52 0M360 78c16-2 34 4 52 0" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round"/>
@@ -1261,8 +1262,8 @@ body.nav-open{overflow:hidden}
     <div class="services">
       <article class="card svc reveal" id="radici-di-autostima">
         <div class="card-media">
-          <img src="https://images.unsplash.com/photo-1601979142879-ad5896cb0617?auto=format&fit=crop&w=960&h=600&q=72"
-               srcset="https://images.unsplash.com/photo-1601979142879-ad5896cb0617?auto=format&fit=crop&w=480&h=300&q=72 480w, https://images.unsplash.com/photo-1601979142879-ad5896cb0617?auto=format&fit=crop&w=960&h=600&q=72 960w"
+          <img src="img/radici-di-autostima-960.webp"
+               srcset="img/radici-di-autostima-480.webp 480w, img/radici-di-autostima-960.webp 960w"
                sizes="(max-width: 699px) 92vw, (max-width: 1039px) 46vw, 380px"
                width="960" height="600" loading="lazy" decoding="async" alt="Radici di un albero ricoperte di muschio che si estendono nel sottobosco illuminato dal sole.">
         </div>
@@ -1279,8 +1280,8 @@ body.nav-open{overflow:hidden}
 
       <article class="card svc reveal" id="diario-della-gratitudine">
         <div class="card-media">
-          <img src="https://images.unsplash.com/photo-1528938102132-4a9276b8e320?auto=format&fit=crop&w=960&h=600&q=72"
-               srcset="https://images.unsplash.com/photo-1528938102132-4a9276b8e320?auto=format&fit=crop&w=480&h=300&q=72 480w, https://images.unsplash.com/photo-1528938102132-4a9276b8e320?auto=format&fit=crop&w=960&h=600&q=72 960w"
+          <img src="img/diario-della-gratitudine-960.webp"
+               srcset="img/diario-della-gratitudine-480.webp 480w, img/diario-della-gratitudine-960.webp 960w"
                sizes="(max-width: 699px) 92vw, (max-width: 1039px) 46vw, 380px"
                width="960" height="600" loading="lazy" decoding="async" alt="Quaderno rosa con la scritta “Today I am grateful” accanto a un rametto verde e a una penna dorata.">
         </div>
@@ -1296,8 +1297,8 @@ body.nav-open{overflow:hidden}
 
       <article class="card svc reveal" id="percorso-autostima">
         <div class="card-media">
-          <img src="https://images.unsplash.com/photo-1646158021158-a62028251ae8?auto=format&fit=crop&w=960&h=600&q=72"
-               srcset="https://images.unsplash.com/photo-1646158021158-a62028251ae8?auto=format&fit=crop&w=480&h=300&q=72 480w, https://images.unsplash.com/photo-1646158021158-a62028251ae8?auto=format&fit=crop&w=960&h=600&q=72 960w"
+          <img src="img/percorso-autostima-960.webp"
+               srcset="img/percorso-autostima-480.webp 480w, img/percorso-autostima-960.webp 960w"
                sizes="(max-width: 699px) 92vw, (max-width: 1039px) 46vw, 380px"
                width="960" height="600" loading="lazy" decoding="async" alt="Donna vicino a una finestra con la mano appoggiata sul cuore, in un momento di ascolto di sé.">
         </div>
@@ -1313,8 +1314,8 @@ body.nav-open{overflow:hidden}
 
       <article class="card svc reveal" id="percorso-afrodite">
         <div class="card-media">
-          <img src="https://images.unsplash.com/photo-1779175731719-03aa59ce636b?auto=format&fit=crop&w=960&h=600&q=72"
-               srcset="https://images.unsplash.com/photo-1779175731719-03aa59ce636b?auto=format&fit=crop&w=480&h=300&q=72 480w, https://images.unsplash.com/photo-1779175731719-03aa59ce636b?auto=format&fit=crop&w=960&h=600&q=72 960w"
+          <img src="img/percorso-afrodite-960.webp"
+               srcset="img/percorso-afrodite-480.webp 480w, img/percorso-afrodite-960.webp 960w"
                sizes="(max-width: 699px) 92vw, (max-width: 1039px) 46vw, 380px"
                width="960" height="600" loading="lazy" decoding="async" alt="Donna in abito bianco tra cespugli di rose rosa in fiore, illuminata dal sole.">
         </div>
@@ -1330,8 +1331,8 @@ body.nav-open{overflow:hidden}
 
       <article class="card svc reveal" id="counseling-olistico">
         <div class="card-media">
-          <img src="https://images.unsplash.com/photo-1550327149-f5aef60d38f9?auto=format&fit=crop&w=960&h=600&q=72"
-               srcset="https://images.unsplash.com/photo-1550327149-f5aef60d38f9?auto=format&fit=crop&w=480&h=300&q=72 480w, https://images.unsplash.com/photo-1550327149-f5aef60d38f9?auto=format&fit=crop&w=960&h=600&q=72 960w"
+          <img src="img/counseling-olistico-960.webp"
+               srcset="img/counseling-olistico-480.webp 480w, img/counseling-olistico-960.webp 960w"
                sizes="(max-width: 699px) 92vw, (max-width: 1039px) 46vw, 380px"
                width="960" height="600" loading="lazy" decoding="async" alt="Tazza di tè accanto a un taccuino, una penna e un ramo di fiori rosa su un tavolo chiaro.">
         </div>
@@ -1348,8 +1349,8 @@ body.nav-open{overflow:hidden}
 
       <article class="card svc reveal" id="lettura-runica">
         <div class="card-media">
-          <img src="https://images.unsplash.com/photo-1641745429295-6da17bfe17c4?auto=format&fit=crop&w=960&h=600&q=72"
-               srcset="https://images.unsplash.com/photo-1641745429295-6da17bfe17c4?auto=format&fit=crop&w=480&h=300&q=72 480w, https://images.unsplash.com/photo-1641745429295-6da17bfe17c4?auto=format&fit=crop&w=960&h=600&q=72 960w"
+          <img src="img/lettura-delle-rune-960.webp"
+               srcset="img/lettura-delle-rune-480.webp 480w, img/lettura-delle-rune-960.webp 960w"
                sizes="(max-width: 699px) 92vw, (max-width: 1039px) 46vw, 380px"
                width="960" height="600" loading="lazy" decoding="async" alt="Rune in legno incise con simboli del Futhark, adagiate su piume chiare.">
         </div>

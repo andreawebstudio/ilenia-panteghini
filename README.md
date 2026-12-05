@@ -11,6 +11,7 @@ Sito one-page statico (HTML/CSS/JS, nessuna build).
 - `llms.txt` — scheda del sito per i motori di ricerca AI (ChatGPT, Perplexity, ecc.)
 - `favicon.ico`, `favicon.svg`, `site.webmanifest`, `img/icon-*.png` — icone
 - `img/og-ilenia-panteghini.jpg` — anteprima 1200×630 per WhatsApp e social
+- `fonts/` — Cormorant Garamond e Montserrat ospitati sul sito (niente Google Fonts)
 - `vercel.json` — cache e intestazioni di sicurezza
 
 SEO locale: zona di riferimento Brescia e provincia, servizio online in tutta Italia
